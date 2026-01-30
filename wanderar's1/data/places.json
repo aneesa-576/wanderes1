@@ -1,0 +1,104 @@
+{
+  "cities": [
+    {
+      "name": "hyderabad",
+      "places": [
+        {
+          "id": 1,
+          "name": "Qutb Shahi Tombs",
+          "description": "Royal tomb complex of the Golconda rulers",
+          "image": "assets/images/qutb.jpg",
+          "location": "Ibrahim Bagh, Hyderabad",
+          "footTraffic": "Low to Medium",
+          "audio": "assets/audio/qutb.mp3"
+        },
+        {
+          "id": 2,
+          "name": "Charminar",
+          "description": "Iconic monument symbolizing Hyderabad’s heritage",
+          "image": "assets/images/charminar.jpg",
+          "location": "Old City, Hyderabad",
+          "footTraffic": "High",
+          "audio": "assets/audio/charminar.mp3"
+        },
+        {
+          "id": 3,
+          "name": "Golconda Fort",
+          "description": "Historic fort known for its unique acoustic system",
+          "image": "assets/images/golconda.jpg",
+          "location": "Golconda, Hyderabad",
+          "footTraffic": "Medium",
+          "audio": "assets/audio/golconda.mp3"
+        },
+        {
+          "id": 4,
+          "name": "Chowmahalla Palace",
+          "description": "Grand palace once home to the Nizams of Hyderabad",
+          "image": "assets/images/chowmahalla.jpg",
+          "location": "Khilwat, Hyderabad",
+          "footTraffic": "Medium",
+          "audio": "assets/audio/chowmahalla.mp3"
+        },
+        {
+          "id": 5,
+          "name": "Hussain Sagar Lake",
+          "description": "Vast lake famous for its central Buddha statue",
+          "image": "assets/images/hussain.jpg",
+          "location": "Tank Bund, Hyderabad",
+          "footTraffic": "High",
+          "audio": "assets/audio/hussainlake.mp3"
+        }
+      ]
+    },
+    {
+      "name": "jaipur",
+      "places": [
+        {
+          "id": 1,
+          "name": "Panna Meena Ka Kund",
+          "description": "Symmetrical stepwell showcasing ancient water architecture",
+          "image": "assets/images/panna.jpg",
+          "location": "Amer, Jaipur",
+          "footTraffic": "Low",
+          "audio": "assets/audio/panna.mp3"
+        },
+        {
+          "id": 2,
+          "name": "Hawa Mahal",
+          "description": "Five-storey palace with 953 intricately designed windows",
+          "image": "assets/images/hawa.jpg",
+          "location": "Badi Choupad, Jaipur",
+          "footTraffic": "High",
+          "audio": "assets/audio/hawa.mp3"
+        },
+        {
+          "id": 3,
+          "name": "Amber Fort",
+          "description": "Massive hilltop fort blending Rajput and Mughal styles",
+          "image": "assets/images/amber.jpg",
+          "location": "Amer, Jaipur",
+          "footTraffic": "High",
+          "audio": "assets/audio/amber.mp3"
+        },
+        {
+          "id": 4,
+          "name": "Jal Mahal",
+          "description": "Serene palace floating in the middle of Man Sagar Lake",
+          "image": "assets/images/jal.jpg",
+          "location": "Man Sagar Lake, Jaipur",
+          "footTraffic": "Medium",
+          "audio": "assets/audio/jal.mp3"
+        },
+        {
+          "id": 5,
+          "name": "Nahargarh Fort",
+          "description": "Historic fort offering panoramic views of Jaipur city",
+          "image": "assets/images/nahargarh.jpg",
+          "location": "Aravalli Hills, Jaipur",
+          "footTraffic": "Medium",
+          "audio": "assets/audio/nahargarh.mp3"
+        }
+      ]
+    }
+  ]
+}

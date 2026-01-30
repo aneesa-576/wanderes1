@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WanderAR's.com</title>
+    <style>
+        body {
+            padding: 0;
+            margin: 0;
+        }
+
+        .nav-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            background-color: rgb(75, 15, 15);
+        }
+
+        #span,
+        .nav-bar a {
+            text-decoration: none;
+            padding: 10px;
+            font-size: 20px;
+        }
+
+        #span {
+            margin-right: auto;
+            font-weight: bold;
+            color: white;
+        }
+
+        .nav-bar a {
+            margin-right: 30px;
+            color: white;
+            border-radius: 5px;
+        }
+
+        .nav-bar a:hover {
+            color: black;
+            background-color: rgb(229, 220, 220);
+        }
+
+        .home {
+            text-align: center;
+            background-image: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+            url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+            background-size: cover;
+            background-position: center;
+            padding: 200px 20px;
+            color: white;
+        }
+
+        .search-box {
+            display: flex;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .search-box input {
+            width: 280px;
+            padding: 12px;
+            font-size: 16px;
+            border: 2px solid rgb(75, 15, 15);
+            border-radius: 25px 0 0 25px;
+        }
+
+        .search-box button {
+            padding: 12px 20px;
+            font-size: 16px;
+            background-color: rgb(75, 15, 15);
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 0 25px 25px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<section>
+    <div class="nav-bar">
+        <span id="span">WanderAR's</span>
+        <a href="#home">Home</a>
+        <a href="#contact">Contact</a>
+    </div>
+</section>
+
+<section id="home">
+    <div class="home">
+        <h1>Discover Hidden Gems of India</h1>
+        <p>Explore lesser-known tourist spots and enjoy guided tours!</p>
+
+        <div class="search-box">
+            <input type="search" id="searchInput" placeholder="Enter city name">
+            <button onclick="searchPlace()">🔍</button>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="contact">
+        <h2>Contact Us</h2>
+        <p>Have questions? Reach out!</p>
+    </div>
+</section>
+
+<!-- ✅ JAVASCRIPT ADDED DIRECTLY -->
+<script>
+function searchPlace() {
+    const cityInput = document.getElementById("searchInput").value.trim().toLowerCase();
+
+    if (cityInput === "") {
+        alert("Please enter a city name");
+        return;
+    }
+
+    fetch("data/places.json")
+        .then(response => response.json())
+        .then(data => {
+            const cityExists = data.cities.find(
+                city => city.name.toLowerCase() === cityInput
+            );
+
+            if (cityExists) {
+                localStorage.setItem("selectedCity", cityInput);
+                window.location.href = "explore.html";
+            } else {
+                alert("City not found. Try another city.");
+            }
+        })
+        .catch(error => {
+            console.error("Error loading data:", error);
+            alert("Unable to load city data");
+        });
+}
+</script>
+
+</body>
+</html>
